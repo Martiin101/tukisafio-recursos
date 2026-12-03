@@ -1,7 +1,7 @@
 {
- "version_launcher": 11,
+ "version_launcher": 12,
  "launcher_url": "https://github.com/Martiin101/tukisafio-recursos/releases/download/launcher-1/Tukisafio.exe",
- "launcher_sha1": "36ad87911ab93b138ee8ceb9cd6ad1eb968678f9",
+ "launcher_sha1": "269e3755f6c6d2154f0b1c2add1fe2efd725775a",
  "servidor": {
   "nombre": "Tukisafio",
   "ip": "irvine-penalty.tun.ply.gg",
@@ -44,7 +44,7 @@
   {
    "n": "TukiCielo-1.20.1.jar",
    "u": "https://github.com/Martiin101/tukisafio-recursos/releases/download/launcher-1/TukiCielo-1.20.1.jar",
-   "s": "f44f0b853a0444b27a9f60fbdbfc43f1fd312e84"
+   "s": "899fd66b03688baf3abe21379b7bd6418f492e9c"
   },
   {
    "n": "TukiCielo-arte-1.20.1.jar",
@@ -164,13 +164,13 @@
    "ruta": "config/embeddium-options.json",
    "u": "https://github.com/Martiin101/tukisafio-recursos/releases/download/launcher-1/config_embeddium-options.json",
    "s": "5e347eeab5caaf59c89d3dee2eb4cc9b373c82ae",
-   "modo": "si-falta"
+   "modo": "una-vez"
   },
   {
    "ruta": "options.txt",
    "u": "https://github.com/Martiin101/tukisafio-recursos/releases/download/launcher-1/options.txt",
-   "s": "98eab374518ec47aca33b02c6539df973f67cd31",
-   "modo": "si-falta"
+   "s": "e08dac806a146d8cce1c3863515fbe0b595a1a72",
+   "modo": "mezclar"
   },
   {
    "ruta": "tukisafio/Tukisafio-RP.zip",
@@ -211,7 +211,7 @@
   {
    "ruta": "emotes/fuck-faster.emotecraft",
    "u": "https://github.com/Martiin101/tukisafio-recursos/releases/download/launcher-1/emotes_fuck-faster.emotecraft",
-   "s": "4c77e23762236730cfc70b835cfa867e5fa1d140",
+   "s": "d825711e00c3f982db9660146cbe8ff42128036e",
    "modo": "siempre"
   },
   {
@@ -253,7 +253,7 @@
   {
    "ruta": "emotes/tomoe.emotecraft",
    "u": "https://github.com/Martiin101/tukisafio-recursos/releases/download/launcher-1/emotes_tomoe.emotecraft",
-   "s": "6f04e2d0e122d7c5ebe98e469d003e6a313afcdb",
+   "s": "6c11fb1563d8bfd7e82d0c7bce6fb27df0c1f280",
    "modo": "siempre"
   },
   {
