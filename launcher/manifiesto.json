@@ -1,7 +1,7 @@
 {
- "version_launcher": 23,
+ "version_launcher": 24,
  "launcher_url": "https://github.com/Martiin101/tukisafio-recursos/releases/download/launcher-1/Tukisafio.exe",
- "launcher_sha1": "c425c9f73b147ccbf70b9bcbcd0cda209c9b234d",
+ "launcher_sha1": "2af81c4eab79ff591e08ba219b633d9f5bb8548f",
  "servidor": {
   "nombre": "Tukisafio",
   "ip": "irvine-penalty.tun.ply.gg",
@@ -173,20 +173,8 @@
   {
    "ruta": "options.txt",
    "u": "https://github.com/Martiin101/tukisafio-recursos/releases/download/launcher-1/options.txt",
-   "s": "b2c173705a5bc93974f48302e4cce9e03d2cedba",
+   "s": "64e7f36f9f3cbf7c97d2e04040f68db231bd948a",
    "modo": "mezclar"
-  },
-  {
-   "ruta": "config/emotecraft.json",
-   "u": "https://github.com/Martiin101/tukisafio-recursos/releases/download/launcher-1/config_emotecraft.json",
-   "s": "eca003fdc6912b5a2aa453c3fd85d77110c7da4e",
-   "modo": "una-vez"
-  },
-  {
-   "ruta": "config/ok_zoomer/config.json5",
-   "u": "https://github.com/Martiin101/tukisafio-recursos/releases/download/launcher-1/config_ok_zoomer_config.json5",
-   "s": "8a84a42fbe360ebd51f5bf16859473465bfe140e",
-   "modo": "una-vez"
   },
   {
    "ruta": "config/xaero/minimap/profiles/default.cfg",
