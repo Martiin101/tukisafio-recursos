@@ -1,13 +1,14 @@
 {
- "version_launcher": 18,
+ "version_launcher": 19,
  "launcher_url": "https://github.com/Martiin101/tukisafio-recursos/releases/download/launcher-1/Tukisafio.exe",
- "launcher_sha1": "ce2089a9db1533b62f5485bd11b880c2781155ae",
+ "launcher_sha1": "fb1e4c3862d405a0a2a5e61bbfb8d59150541741",
  "servidor": {
   "nombre": "Tukisafio",
   "ip": "irvine-penalty.tun.ply.gg",
   "ping": "irvine-penalty.tun.ply.gg:49601"
  },
  "discord": "https://discord.gg/a2w7hDj5mQ",
+ "apertura": "2026-12-27T23:00:00-03:00",
  "estado_url": "https://raw.githubusercontent.com/Martiin101/tukisafio-recursos/main/launcher/estado.json",
  "minecraft": "1.20.1",
  "forge": {
