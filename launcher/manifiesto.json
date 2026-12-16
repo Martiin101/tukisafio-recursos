@@ -1,7 +1,7 @@
 {
- "version_launcher": 22,
+ "version_launcher": 23,
  "launcher_url": "https://github.com/Martiin101/tukisafio-recursos/releases/download/launcher-1/Tukisafio.exe",
- "launcher_sha1": "5f03d1ac847df7ce8fa6efe6ff51e529352aa986",
+ "launcher_sha1": "c425c9f73b147ccbf70b9bcbcd0cda209c9b234d",
  "servidor": {
   "nombre": "Tukisafio",
   "ip": "irvine-penalty.tun.ply.gg",
@@ -173,8 +173,38 @@
   {
    "ruta": "options.txt",
    "u": "https://github.com/Martiin101/tukisafio-recursos/releases/download/launcher-1/options.txt",
-   "s": "e08dac806a146d8cce1c3863515fbe0b595a1a72",
+   "s": "b2c173705a5bc93974f48302e4cce9e03d2cedba",
    "modo": "mezclar"
+  },
+  {
+   "ruta": "config/emotecraft.json",
+   "u": "https://github.com/Martiin101/tukisafio-recursos/releases/download/launcher-1/config_emotecraft.json",
+   "s": "eca003fdc6912b5a2aa453c3fd85d77110c7da4e",
+   "modo": "una-vez"
+  },
+  {
+   "ruta": "config/ok_zoomer/config.json5",
+   "u": "https://github.com/Martiin101/tukisafio-recursos/releases/download/launcher-1/config_ok_zoomer_config.json5",
+   "s": "8a84a42fbe360ebd51f5bf16859473465bfe140e",
+   "modo": "una-vez"
+  },
+  {
+   "ruta": "config/xaero/minimap/profiles/default.cfg",
+   "u": "https://github.com/Martiin101/tukisafio-recursos/releases/download/launcher-1/config_xaero_minimap_profiles_default.cfg",
+   "s": "588bb96eaa5b0b494584f000ba8abfb12bb76a1c",
+   "modo": "una-vez"
+  },
+  {
+   "ruta": "config/xaero/minimap/profiles/entity_radar_categories/default.cfg.json",
+   "u": "https://github.com/Martiin101/tukisafio-recursos/releases/download/launcher-1/config_xaero_minimap_profiles_entity_radar_categories_default.cfg.json",
+   "s": "4c989b73aa85b5f08ebf20715ea8372a56e1f5d1",
+   "modo": "una-vez"
+  },
+  {
+   "ruta": "config/xaero/minimap/profiles/info_display_config/default.cfg.txt",
+   "u": "https://github.com/Martiin101/tukisafio-recursos/releases/download/launcher-1/config_xaero_minimap_profiles_info_display_config_default.cfg.txt",
+   "s": "2b8d12369471b57bfa6426254b2170bc8e6b3b88",
+   "modo": "una-vez"
   },
   {
    "ruta": "tukisafio/Tukisafio-RP.zip",
