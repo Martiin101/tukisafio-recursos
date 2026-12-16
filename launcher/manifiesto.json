@@ -1,7 +1,7 @@
 {
- "version_launcher": 19,
+ "version_launcher": 20,
  "launcher_url": "https://github.com/Martiin101/tukisafio-recursos/releases/download/launcher-1/Tukisafio.exe",
- "launcher_sha1": "fb1e4c3862d405a0a2a5e61bbfb8d59150541741",
+ "launcher_sha1": "1cd660daa922e49d6e6bd96bdddde9f300ca9c2d",
  "servidor": {
   "nombre": "Tukisafio",
   "ip": "irvine-penalty.tun.ply.gg",
