@@ -1,7 +1,7 @@
 {
- "version_launcher": 24,
+ "version_launcher": 25,
  "launcher_url": "https://github.com/Martiin101/tukisafio-recursos/releases/download/launcher-1/Tukisafio.exe",
- "launcher_sha1": "2af81c4eab79ff591e08ba219b633d9f5bb8548f",
+ "launcher_sha1": "5bb6d031c369be64622475877b34bc5a84a5e92c",
  "servidor": {
   "nombre": "Tukisafio",
   "ip": "irvine-penalty.tun.ply.gg",
@@ -48,7 +48,7 @@
   {
    "n": "TukiCielo-1.20.1.jar",
    "u": "https://github.com/Martiin101/tukisafio-recursos/releases/download/launcher-1/TukiCielo-1.20.1.jar",
-   "s": "1a36db81ab7931fc8c9bdea9aeca4bfa912111bf"
+   "s": "cbb3759b9795e84927e7ec9462f1e7294a16c4b2"
   },
   {
    "n": "TukiCielo-arte-1.20.1.jar",
