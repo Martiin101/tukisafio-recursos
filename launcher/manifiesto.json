@@ -48,12 +48,12 @@
   {
    "n": "TukiCielo-1.20.1.jar",
    "u": "https://github.com/Martiin101/tukisafio-recursos/releases/download/launcher-1/TukiCielo-1.20.1.jar",
-   "s": "b40fcf90e5083cba90aa765309f6a5f78136b2fa"
+   "s": "3892d9388ea33e7a39d98db70a365d4ad81682c5"
   },
   {
    "n": "TukiCielo-arte-1.20.1.jar",
    "u": "https://github.com/Martiin101/tukisafio-recursos/releases/download/launcher-1/TukiCielo-arte-1.20.1.jar",
-   "s": "ac3016e994ddf9afd41e7ac2dacba6ff53f455d7"
+   "s": "60382b39e2bc665350899c5bbfc5d6fc4f26cfe0"
   },
   {
    "n": "balm-forge-1.20.1-7.3.44.jar",
@@ -203,7 +203,7 @@
   {
    "ruta": "tukisafio/Tukisafio-RP.zip",
    "u": "https://github.com/Martiin101/tukisafio-recursos/releases/download/launcher-1/tukisafio_Tukisafio-RP.zip",
-   "s": "650fc7df92597d67992c024dc4d62983c2b4bf70",
+   "s": "f5421417aeb92abd796d0333fe5fd8cfba11e2c4",
    "modo": "siempre"
   },
   {
